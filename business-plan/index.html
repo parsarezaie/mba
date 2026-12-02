@@ -77,8 +77,8 @@
         </div>
         <div class="flex items-center gap-3">
           <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-3.5 text-center min-w-[120px]">
-            <div class="text-2xl font-black text-amber-300">۴ جلسه</div>
-            <div class="text-xs text-blue-100 font-medium">۱۳.۵ ساعت تدریس تحلیلی</div>
+            <div class="text-2xl font-black text-amber-300">۵ جلسه</div>
+            <div class="text-xs text-blue-100 font-medium">۱۷.۱ ساعت تدریس تحلیلی</div>
           </div>
         </div>
       </div>
@@ -99,6 +99,9 @@
         </button>
         <button onclick="switchTab('session4')" id="tab-session4" class="tab-btn px-4 py-2.5 rounded-xl text-xs md:text-sm font-semibold transition-all bg-white/15 text-white hover:bg-white/25">
           جلسه ۴: 7S و IDBASS، ۶ نیروی رقابتی و انقلاب پلتفرم
+        </button>
+        <button onclick="switchTab('session5')" id="tab-session5" class="tab-btn px-4 py-2.5 rounded-xl text-xs md:text-sm font-semibold transition-all bg-white/15 text-white hover:bg-white/25">
+          جلسه ۵ (پایانی): سطوح محصول، منحنی راجرز و اکوسیستم پلتفرمی
         </button>
         <button onclick="switchTab('books')" id="tab-books" class="tab-btn px-4 py-2.5 rounded-xl text-xs md:text-sm font-semibold transition-all bg-white/15 text-white hover:bg-white/25">
           📚 قفسه کتاب و مراجع علمی
@@ -305,6 +308,40 @@
       <!-- Layer 1: Visual Matrix & Executive Roadmap -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         
+        <!-- Case: Taobao & Alibaba Ecosystem -->
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 text-white shadow-md flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full font-bold border border-purple-500/30">اکوسیستم پلتفرمی</span>
+              <span class="text-xs text-amber-400 font-bold">تائوبائو، دیجی‌کالا و اسنپ</span>
+            </div>
+            <h3 class="text-lg font-black text-amber-400 mb-2">پلتفرم تائوبائو (علی‌بابا) در قیاس با تجارت الکترونیک ایران</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-justify mb-4">
+              تائوبائو با اتکا به اعتبار برند مادر و تسویه امانی لحظه‌ای، ترس خرید آنلاین و ضعف لجستیک را برطرف کرد و فروشندگان خرد را به کارآفرین تبدیل نمود. در ایران نیز دیجی‌کالا با زیرساخت اعتماد و لجستیک بر بامیلو غلبه کرد و اسنپ مدل اکوسیستمی را بومی‌سازی نمود.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-800 text-[11px] text-purple-300">
+            <strong>درس استراتژیک:</strong> پلتفرم جزیره‌ای محکوم به شکست است؛ زیرساخت، پرداخت امن و اعتماد باید یکپارچه باشند.
+          </div>
+        </div>
+
+        <!-- Case: London Electric Tricycle -->
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 text-white shadow-md flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs bg-rose-500/20 text-rose-300 px-3 py-1 rounded-full font-bold border border-rose-500/30">خطای بخش‌بندی</span>
+              <span class="text-xs text-amber-400 font-bold">سه‌چرخه برقی لندن</span>
+            </div>
+            <h3 class="text-lg font-black text-amber-400 mb-2">شکست مهندس لندنی و موفقیت خریدار اسپانیایی</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-justify mb-4">
+              تولید یک خودروی سه‌چرخه برقی جذاب در شهر آلوده‌ای چون لندن با تبلیغات پرهزینه تنها به فروش ۶ دستگاه انجامید؛ زیرا مخترع گرفتار تعصب هزینه غرق‌شده بود و سگمنت غلط را هدف گرفت. خریدار اسپانیایی با تغییر Mindset و انتخاب سگمنت درست، همان محصول را تجاری‌سازی کرد.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-800 text-[11px] text-rose-300">
+            <strong>درس استراتژیک:</strong> محصول خوب در سگمنت اشتباه شکست می‌خورد؛ هرگز اسیر لجاجت هزینه غرق‌شده نشوید.
+          </div>
+        </div>
+
         <!-- Case: Hilti & Platformization -->
         <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 text-white shadow-md flex flex-col justify-between">
           <div>
@@ -2226,6 +2263,278 @@
 
     </div>
 
+    <!-- TAB: SESSION 5 -->
+    <div id="content-session5" class="tab-content hidden space-y-8">
+      
+      <!-- Session Header Card -->
+      <div class="bg-gradient-to-r from-slate-900 via-purple-950 to-slate-900 text-white rounded-3xl p-6 md:p-8 shadow-xl border border-purple-800/40">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+          <div class="inline-flex items-center gap-2 bg-purple-500/20 border border-purple-400/30 text-purple-300 text-xs px-3.5 py-1 rounded-full font-bold">
+            <span>جلسه پنجم (پایانی)</span>
+            <span>•</span>
+            <span>۵ آذر ۱۴۰۵</span>
+            <span>•</span>
+            <span>مدت تدریس: ۳ ساعت و ۳۸ دقیقه</span>
+          </div>
+          <button onclick="toggleSessionFull('s5')" id="btn-toggle-s5" class="inline-flex items-center gap-2 bg-purple-600 hover:bg-purple-500 text-white text-xs md:text-sm font-bold px-4 py-2 rounded-xl shadow transition-all hover:scale-105">
+            <span>مطالعه متن کامل و تفصیلی جلسه</span>
+            <span id="icon-toggle-s5">▼</span>
+          </button>
+        </div>
+        <h2 class="text-xl md:text-3xl font-black mb-3">
+          سطوح پنج‌گانه ارزش محصول، تله هزینه غرق‌شده، استراتژی دوگانه تاب‌آوری و اکوسیستم‌های پلتفرمی
+        </h2>
+        <p class="text-slate-300 text-xs md:text-sm leading-relaxed text-justify max-w-3xl">
+          صعود از محصول خام (Core) به ارزش توسعه‌یافته (Augmented) در کیس رولکس و کلمن، نقش آمیگدال و گوش دادن فعال در مذاکره B2B، شکست سه‌چرخه برقی لندنی و تله هزینه غرق‌شده، تلفیق ماتریس BCG و چرخه عمر صنعت، کیس تیفانی و انویدیا، شکاف ۱۶٪ منحنی راجرز، و تحلیل اکوسیستم تائوبائو (علی‌بابا) در قیاس با دیجی‌کالا و اسنپ.
+        </p>
+      </div>
+
+      <!-- Layer 1: Visual Matrix & Executive Roadmap -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-slate-200">
+          <h4 class="text-amber-400 font-bold text-sm mb-3 flex items-center gap-2">
+            <span>⌚ سطوح پنج‌گانه محصول و گذار از محصول‌زدگی</span>
+          </h4>
+          <p class="text-xs text-slate-300 leading-relaxed text-justify mb-3">
+            بسیاری از کسب‌وکارهای ایرانی در سطح Core Product متوقف می‌شوند. رولکس ساعت نمی‌فروشد بلکه هویت می‌فروشد، و کلمن یک اکوسیستم کمپینگ است نه صرفاً یخچال پلاستیکی. در مذاکره B2B نیز گوش دادن فعال و کنترل آمیگدال دروازه اعتماد است.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-slate-200">
+          <h4 class="text-amber-400 font-bold text-sm mb-3 flex items-center gap-2">
+            <span>🚲 تله هزینه غرق‌شده در کیس سه‌چرخه برقی لندنی</span>
+          </h4>
+          <p class="text-xs text-slate-300 leading-relaxed text-justify mb-3">
+            مهندس لندنی محصولی نوآورانه ساخت اما به دلیل بخش‌بندی غلط بازار و لجاجت ناشی از هزینه غرق‌شده فقط ۶ دستگاه فروخت. خریدار اسپانیایی با تغییر Mindset و انتخاب سگمنت صحیح همان محصول را به موفقیت رساند.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-slate-200">
+          <h4 class="text-amber-400 font-bold text-sm mb-3 flex items-center gap-2">
+            <span>📈 تلفیق BCG با چرخه عمر و شکاف ۱۶٪ راجرز</span>
+          </h4>
+          <p class="text-xs text-slate-300 leading-relaxed text-justify mb-3">
+            با یک ابزار تکی به جنگ استراتژی نمی‌رویم؛ مرحله معرفی با خانه علامت سوال BCG متناظر است. در منحنی راجرز نیز نباید موفقیت نزد ۲-۳٪ نوآوران اولیه را به کل بازار تعمیم داد؛ عبور از شکاف ۱۶٪ نیازمند تاب‌آوری یا شجاعت Exit است.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-slate-200">
+          <h4 class="text-amber-400 font-bold text-sm mb-3 flex items-center gap-2">
+            <span>🌐 اکوسیستم تائوبائو (علی‌بابا) در قیاس با ایران</span>
+          </h4>
+          <p class="text-xs text-slate-300 leading-relaxed text-justify mb-3">
+            تائوبائو با تکیه بر اعتبار علی‌بابا و پرداخت امانی، دردهای دسترسی، لجستیک و اعتماد را حل کرد و فروشندگان خرد را کارآفرین ساخت؛ در حالی که پلتفرم‌های ایرانی اغلب جزیره‌ای عمل می‌کنند و در رقابت داخلی، زیرساخت و اعتماد (دیجی‌کالا و اسنپ) تعیین‌کننده است.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Layer 2: Toggleable Complete Canonical Lecture Notes -->
+      <div id="full-s5" class="hidden bg-white rounded-3xl p-6 md:p-10 shadow-lg border border-slate-200 prose-custom">
+        <h1 id="bp-">طرح تدوین کسب‌وکار (BP) - جلسه پنجم (پایانی): سطوح پنج‌گانه ارزش محصول، تله هزینه غرق‌شده، استراتژی دوگانه تاب‌آوری و اکوسیستم‌های پلتفرمی</h1>
+<p><strong>مدرس:</strong> استاد رحیم‌زاده<br />
+<strong>مرجع علمی و آکادمیک:</strong> دانشکده اقتصاد دانشگاه تهران - گرایش مدیریت استراتژیک MBA (کد دوره: <code>mba-sm05--06-1</code>)<br />
+<strong>تاریخ برگزاری:</strong> ۵ آذر ۱۴۰۵<br />
+<strong>مدیر تدوین، ساختاردهی و نگارش جامع:</strong> پارسا رضائی (Parsa Rezaie)<br />
+<strong>پروفایل حرفه‌ای:</strong> <a href="https://www.linkedin.com/in/parsarezaie/">linkedin.com/in/parsarezaie</a></p>
+<hr />
+<h2 id="executive-summary">۱. شناسنامه جلسه و چکیده راهبردی اجرایی (Executive Summary)</h2>
+<h3 id="_1">۱.۱. جوهره، فلسفه محوری و پیام بنیادین جلسه پایانی</h3>
+<p>پنجمین و آخرین جلسه از دوره «طرح تدوین کسب‌وکار (Business Plan)» با تدریس استاد رحیم‌زاده در دانشکده اقتصاد دانشگاه تهران، به <strong>«جمع‌بندی کلان زنجیره ارزش، گذار از محصول‌زدگی به خلق ارزش توسعه‌یافته، مدیریت عدم قطعیت در بحران‌ها، منحنی پذیرش نوآوری راجرز و مهندسی اکوسیستم‌های پلتفرمی»</strong> اختصاص یافت.</p>
+<p>استاد رحیم‌زاده در این نشست پایانی نشان دادند که چرا در بازارهای بالغ و پررقابت، مزیت‌های رقابتی کتابی و ایستا خیلی زود توسط رقبا کپی می‌شوند و بقا در گروی سه قابلیت است: ۱) صعود از لایه محصول خام (Core Product) به ارزش‌های توسعه‌یافته و هویتی (Augmented Product)، ۲) تلفیق پویای ابزارهای تحلیلی (هم‌افزایی BCG و چرخه عمر صنعت) به جای نسخه‌پیچی کلاسیکِ خشک، و ۳) برخورداری از ذهنیت (Mindset) تاب‌آور برای تغییر بخش بازار، پذیرش استراتژی خروج به‌موقع (Exit) و ساخت اکوسیستم‌های مبتنی بر اعتماد پلتفرمی (نظیر تائوبائو و اسنپ).</p>
+<div class="overflow-x-auto my-6">
+  <table class="min-w-full text-right border border-slate-700 rounded-lg overflow-hidden text-sm">
+    <thead class="bg-slate-800 text-amber-400">
+      <tr>
+        <th class="p-3 border-b border-slate-700">محور راهبردی</th>
+        <th class="p-3 border-b border-slate-700">تله رایج کسب‌وکارهای ایرانی</th>
+        <th class="p-3 border-b border-slate-700">الگوی علمی و راهبردی استاد رحیم‌زاده</th>
+        <th class="p-3 border-b border-slate-700">کاربرد در تدوین نهایی BP</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-slate-700/50 bg-slate-900/60 text-slate-200">
+      <tr class="hover:bg-slate-800/50">
+        <td class="p-3 font-semibold text-white">سطوح ارزش محصول</td>
+        <td class="p-3">توقف در سطح Core/Generic Product و رقابت فرسایشی روی قیمت</td>
+        <td class="p-3 text-emerald-400">ارتقا به Augmented Product و ارزش هویتی (رولکس، اکوسیستم کلمن)</td>
+        <td class="p-3 text-slate-300">افزایش تمایل به پرداخت مشتری و رهایی از حاشیه سود کالایی</td>
+      </tr>
+      <tr class="hover:bg-slate-800/50">
+        <td class="p-3 font-semibold text-white">تله هزینه غرق‌شده</td>
+        <td class="p-3">پافشاری متعصبانه بر سگمنت اشتباه به دلیل هزینه‌های قبلی</td>
+        <td class="p-3 text-emerald-400">تفکیک کیفیت محصول از سگمنت بازار و شجاعت اصلاح مسیر (کیس لندنی)</td>
+        <td class="p-3 text-slate-300">طراحی نقاط چرخش (Pivot) و تعریف روشن استراتژی خروج (Exit)</td>
+      </tr>
+      <tr class="hover:bg-slate-800/50">
+        <td class="p-3 font-semibold text-white">مدیریت عدم قطعیت</td>
+        <td class="p-3">تکیه بر یک ابزار تکی یا برنامه‌ریزی صلب ۵ ساله در محیط بی‌ثبات</td>
+        <td class="p-3 text-emerald-400">تلفیق BCG + چرخه عمر و اجرای هم‌زمان تاب‌آوری و رشد (انویدیا)</td>
+        <td class="p-3 text-slate-300">تثبیت حیات و بقا پیش از شتاب‌گیری رشد در شوک‌های اقتصادی</td>
+      </tr>
+      <tr class="hover:bg-slate-800/50">
+        <td class="p-3 font-semibold text-white">انتشار نوآوری (راجرز)</td>
+        <td class="p-3">تعمیم موفقیت نزد ۲-۳٪ نوآوران اولیه به کل بازار انبوه</td>
+        <td class="p-3 text-emerald-400">عبور مهندسی‌شده از شکاف ۱۶٪ میان پذیرندگان اولیه و اکثریت</td>
+        <td class="p-3 text-slate-300">واقع‌بینی در پیش‌بینی سرعت نفوذ بازار در مدل مالی</td>
+      </tr>
+      <tr class="hover:bg-slate-800/50">
+        <td class="p-3 font-semibold text-white">اکوسیستم پلتفرمی</td>
+        <td class="p-3">توسعه جزیره‌ای پلتفرم‌ها بدون زیرساخت اعتماد و لجستیک</td>
+        <td class="p-3 text-emerald-400">الگوی یکپارچه تائوبائو (علی‌بابا) و تسویه امانی اعتمادساز</td>
+        <td class="p-3 text-slate-300">کاهش اصطکاک پرداخت/لجستیک و تبدیل فروشندگان خرد به کارآفرین</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="my-8 p-6 bg-slate-900 text-white rounded-2xl border border-slate-800 shadow-md">
+  <div class="text-amber-400 font-bold text-lg mb-4 flex items-center gap-2">
+    <span>🧭</span> نقشه جریان ارزش و جمع‌بندی نهایی جلسه پنجم
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+    <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700">
+      <div class="text-emerald-400 font-bold mb-2">فاز ۱: ارزش، نورومارکتینگ و سگمنت</div>
+      <p class="text-slate-300 leading-relaxed text-xs">
+        ۵ سطح محصول (Core تا Augmented)، کنترل آمیگدال و گوش دادن فعال در مذاکره، تله هزینه غرق‌شده در کیس سه‌چرخه لندنی و نفوذ هوشمند ۱۹۵۲ در چین.
+      </p>
+    </div>
+    <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700">
+      <div class="text-cyan-400 font-bold mb-2">فاز ۲: استراتژی دوگانه و منحنی راجرز</div>
+      <p class="text-slate-300 leading-relaxed text-xs">
+        تلفیق BCG و چرخه عمر صنعت، کیس تیفانی و یکپارچه‌سازی رو به عقب، تاب‌آوری در عدم قطعیت (انویدیا)، شکاف ۱۶٪ راجرز و شجاعت استراتژی خروج (Exit).
+      </p>
+    </div>
+    <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700">
+      <div class="text-amber-400 font-bold mb-2">فاز ۳: اکوسیستم پلتفرمی و تاب‌آوری</div>
+      <p class="text-slate-300 leading-relaxed text-xs">
+        کالبدشکافی پلتفرم تائوبائو (گروه علی‌بابا)، قیاس زیرساخت اعتماد در دیجی‌کالا و اسنپ در برابر شکست بامیلو و تکلیف بومی‌سازی بوم کسب‌وکار ایرانی.
+      </p>
+    </div>
+  </div>
+</div>
+
+<hr />
+<h2 id="_2">۲. گذار از محصول‌زدگی: سطوح پنج‌گانه محصول و نورومارکتینگ مذاکره</h2>
+<h3 id="core-product-augmented-product">۲.۱. سطوح پنج‌گانه محصول: از Core Product تا Augmented Product و ارزش هویتی</h3>
+<p>استاد رحیم‌زاده با انتقاد از اینکه بسیاری از کسب‌وکارهای ایرانی «محصول‌زده» هستند و معمولاً از سطح سوم بالاتر نمی‌روند، مدل طبقه‌بندی محصول را تشریح کردند:
+- <strong>محصول هسته (Core Product):</strong> کارکرد پایه و فیزیکی (مانند موتور و کابین آسانسور برای انتقال از طبقه اول به دوم، یا ساعت برای نشان دادن زمان).
+- <strong>محصول عمومی و مورد انتظار (Generic / Expected Product):</strong> استانداردهای رایج بازار.
+- <strong>محصول توسعه‌یافته (Augmented Product):</strong> افزودن خدمات، تجربه کاربری، طراحی، پشتیبانی، پلتفرم و افزونه‌هایی که ارزش ادراک‌شده را جهش می‌دهند و مشتری حاضر است برای آن هزینه بالاتری بپردازد.
+- <strong>مثال‌های عینی کلاس:</strong>
+  - <strong>رولکس (Rolex):</strong> هیچ‌کس برای دانستن ساعت ۲ یا ۴ میلیارد تومان نمی‌پردازد؛ مشتری در لایه بالا در حال خریدن «هویت» و اتصال به جایگاه اجتماعی خویش است.
+  - <strong>برند کلمن (Coleman):</strong> در بازار ایران از این برند صرفاً به عنوان یک باکس یخچال پلاستیکی استفاده می‌شود، در حالی که کلمن در جهان یک اکوسیستم کامل تجربه کمپینگ است.</p>
+<h3 id="_3">۲.۲. آمیگدال، گوش دادن فعال و ارتباط ناخودآگاه در جلسات تجاری</h3>
+<p>استاد به نقش مغز و <strong>آمیگدال (Amygdala)</strong> در واکنش‌های هیجانی، عصبانیت و قضاوت‌های سریع اشاره کردند. مدیر حرفه‌ای اجازه نمی‌دهد آمیگدال جلسه را رهبری کند؛ بلکه با حفظ خونسردی، ایجاد هم‌سویی ناخودآگاه و <strong>گوش دادن فعال (Active Listening)</strong> (تفاوت بنیادین شنیدن صوت با پردازش ذهنی و بازخورد تأییدکننده به طرف مقابل)، اعتماد اولیه را برای ورود به پروژه‌ها می‌سازد. در نقطه مقابل، بی‌توجهی به مخاطب (نظیر سرگرم شدن با گوشی تلفن در جلسه فروش) حتی بهترین محصول و قیمت را از دور رقابت خارج می‌کند.</p>
+<hr />
+<h2 id="_4">۳. تله هزینه غرق‌شده، خطای بخش‌بندی و نفوذ هوشمند در بازار</h2>
+<h3 id="_5">۳.۱. کیس‌استادی سه‌چرخه برقی لندن: محصول خوب در سگمنت غلط</h3>
+<p>استاد پرونده واقعی یک مهندس برق لندنی (مبتکر نخستین خودروی سه‌چرخه برقی کوچک در شهر آلوده‌ای چون لندن) را تحلیل کردند:
+- با وجود نوآوری فنی و تبلیغات گسترده با اینفلوئنسرها، این مخترع تنها ۶ دستگاه فروخت و شکست خورد.
+- یک استراتژیست آمریکایی به او هشدار داد که <strong>بخش‌بندی بازار (Segmentation)</strong> او غلط است و پیشنهاد اصلاح مدل کسب‌وکار داد؛ اما مخترع به دلیل <strong>تعصب شناختی و تله هزینه غرق‌شده (Sunk Cost Bias)</strong> حاضر به پذیرش خطای خود نشد.
+- در نهایت خریداری از اسپانیا با تغییر طرز فکر (Mindset) و تغییر سگمنت هدف، همان محصول را در بازار مناسب تجاری‌سازی کرد. <strong>درس کلیدی:</strong> شکست در فروش همیشه به معنای بد بودن محصول نیست؛ اغلب نشانه اشتباه بودن سگمنت هدف و لجاجت بنیان‌گذار است.</p>
+<h3 id="-">۳.۲. کیس‌استادی ورود به بازار اشباع چین (انسولین - سال ۱۹۵۲ میلادی)</h3>
+<p>زمانی که در سال ۱۹۵۲ رقبای قدرتمند محلی بیش از ۶۰ تا ۷۰ درصد بازار داروهای انسولینی چین را در اختیار داشتند، یک بازیگر خارجی به جای تبلیغات پرهزینه و بی‌اثر، مستقیماً با دولت وقت چین بر سر <strong>داده‌ها و اطلاعات بیماران دیابتی</strong> مذاکره کرد و از طریق انتخاب «نقطه تماس درست» وارد بازار شد.</p>
+<hr />
+<h2 id="_6">۴. تلفیق مدل‌ها، استراتژی دوگانه (تاب‌آوری + رشد) و مدیریت عدم قطعیت</h2>
+<h3 id="bcg">۴.۱. هم‌افزایی ماتریس BCG و چرخه عمر صنعت</h3>
+<p>استاد رحیم‌زاده تأکید کردند که <strong>«ما با یک مدل و یک ابزار به سراغ استراتژی نمی‌رویم»</strong>؛ بلکه باید مدل‌ها را با هم تلفیق کرد:
+- تطبیق <strong>مرحله معرفی</strong> در چرخه عمر محصول/صنعت با خانه <strong>علامت سوال (Question Mark)</strong> در ماتریس BCG؛ جایی که نیاز به سرمایه‌گذاری پرریسک اما گزینشی وجود دارد و بسیاری از پروژه‌های ایرانی (نظیر طرح‌های گردشگری فاقد مطالعه در دماوند و پروژه‌های ساحلی یا ناوگان هوایی مثل ATR 72) به دلیل سرمایه‌گذاری «الله‌بختکی» و بدون اعتبارسنجی به شکست انجامیدند.</p>
+<h3 id="backward-integration">۴.۲. استراتژی یکپارچه‌سازی رو به عقب (Backward Integration) و کیس تیفانی</h3>
+<p>استاد با اشاره به برند جواهرسازی <strong>تیفانی (Tiffany &amp; Co.)</strong> و دسترسی مستقیم به معادن سنگ‌های قیمتی و طلا (یکپارچه‌سازی رو به عقب برای کنترل تأمین‌کننده)، هشدار دادند که در شرایط بحرانی، تصمیمات شتاب‌زده (مانند تخفیف دادن روی ارزش ذاتی طلا یا آب کردن اعتبار برند برای نقدینگی فوری) می‌تواند کل هویت یک برند لوکس را برای همیشه نابود کند و راه بازگشتی باقی نگذارد.</p>
+<h3 id="_7">۴.۳. استراتژی دوگانه هم‌زمان و مدیریت عدم قطعیت (کیس انویدیا)</h3>
+<ul>
+<li>در شرایط ناپایدار و طاقت‌فرسای اقتصادی، برنامه‌ریزی استراتژیک کلاسیکِ صلب ۳ تا ۵ ساله کارایی ندارد. مدیر باید مهارت استفاده هم‌زمان از <strong>دو استراتژی متضاد</strong> را داشته باشد: ابتدا تثبیت <strong>بقا و تاب‌آوری (Resilience)</strong> در برابر شوک‌ها (نظیر نوسان نرخ بهره یا بحران‌های پیش‌بینی‌ناپذیر که نمی‌دانید دو روز طول می‌کشند یا سه سال، مشابه انعطاف استراتژیک <strong>انویدیا / Nvidia</strong>)، و سپس حرکت به سمت استراتژی رشد.</li>
+<li><strong>استراتژی یعنی مدیریت عدم قطعیت:</strong> پیدا کردن مسیر و تصمیم‌گیری حساب‌شده در محیطی که متغیرهای کلان آن قطعی نیستند.</li>
+</ul>
+<hr />
+<h2 id="exit">۵. منحنی پذیرش نوآوری راجرز، شکاف ۱۶٪ و استراتژی خروج (Exit)</h2>
+<div class="my-6 p-6 bg-slate-900 text-white rounded-2xl border border-slate-800 shadow-md">
+  <h4 class="text-amber-400 font-bold text-base mb-3">📈 کالبدشکافی شکاف پذیرش در منحنی راجرز (Rogers Diffusion Curve)</h4>
+  <p class="text-xs text-slate-300 leading-relaxed mb-4">
+    استاد رحیم‌زاده با ترسیم منحنی انتشار نوآوری راجرز نشان دادند که جذب ۲ تا ۳ درصد «نوآوران» اولیه (کسانی که عاشق تست چیزهای جدیدند) ساده است؛ اما چالش مرگبار استارتاپ‌ها، عبور از شکاف میان این ۲-۳ درصد و رسیدن به **۱۳.۵ درصد پذیرندگان اولیه** (در مجموع **۱۶ درصد سهم بازار**) است.
+  </p>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+    <div class="p-3 rounded-xl bg-slate-800/80 border border-slate-700">
+      <div class="text-cyan-300 font-bold mb-1">۱. فریب تقاضای اولیه</div>
+      <p class="text-slate-300">فروش به ۲-۳٪ کنجکاو اولیه نشانه تثبیت در بازار انبوه نیست.</p>
+    </div>
+    <div class="p-3 rounded-xl bg-slate-800/80 border border-slate-700">
+      <div class="text-rose-300 font-bold mb-1">۲. ضرورت استراتژی خروج (Exit)</div>
+      <p class="text-slate-300">وقتی تمام توان به کار گرفته شد و عبور از شکاف ممکن نیست، باید شجاعت «کات کردن» و خروج به‌موقع را داشت.</p>
+    </div>
+    <div class="p-3 rounded-xl bg-slate-800/80 border border-slate-700">
+      <div class="text-emerald-300 font-bold mb-1">۳. ذهنیت (Mindset) نجات‌بخش</div>
+      <p class="text-slate-300">در بحران‌ها، نه ابزارهای نرم‌افزاری، بلکه طرز فکر رشد و تیم حرفه‌ای اطراف مدیرعامل سازمان را نجات می‌دهد.</p>
+    </div>
+  </div>
+</div>
+
+<hr />
+<h2 id="_8">۶. اکوسیستم‌های پلتفرمی و تاب‌آوری دیجیتال: تائوبائو، دیجی‌کالا، بامیلو و اسنپ</h2>
+<p>در بخش پایانی دوره، استاد رحیم‌زاده مدل کسب‌وکار پلتفرم‌های موفق دیجیتال را در چین و ایران مقایسه کردند:
+- <strong>کیس‌استادی تائوبائو (Taobao - گروه علی‌بابا در چین):</strong> تائوبائو با تکیه بر دو منبع کلیدی یعنی <strong>«اعتبار برند مادر علی‌بابا»</strong> و <strong>«زیرساخت فناوری اطلاعات و پرداخت امن»</strong>، سه درد بزرگ بازار (دسترسی ضعیف مشتری، نبود لجستیک مطمئن و ترس از پرداخت آنلاین) را حل کرد. سازوکار تسویه امانی (واریز وجه به فروشنده پس از اطمینان خریدار) اعتماد ساخت و هزاران فروشنده خرد را به کارآفرین تبدیل نمود.
+- <strong>قیاس با زیست‌بوم ایران (اسنپ، دیجی‌کالا و شکست بامیلو):</strong> استاد تأکید کردند که در ایران بسیاری از پلتفرم‌ها به‌صورت <strong>«جزیره‌ای»</strong> و ناقص اجرا می‌شوند. در رقابت تجارت الکترونیک، برتری <strong>دیجی‌کالا</strong> بر <strong>بامیلو</strong> ناشی از سرمایه‌گذاری عمیق بر ایجاد اعتماد و مالکیت زیرساخت لجستیکی بود؛ همان‌طور که <strong>اسنپ</strong> با حل زیرساخت اولیه و کسب اعتماد، توانست شبکه خود را در سراسر خدمات گسترش دهد.</p>
+<hr />
+<h2 id="_9">۷. دیالوگ‌های سقراطی کلاسی و جمع‌بندی تکلیف پایانی</h2>
+<h3 id="_10">دیالوگ اول: درباره تفاوت شنیدن با گوش دادن فعال</h3>
+<ul>
+<li><strong>دانشجو:</strong> در جلسات فروش و مذاکره B2B، تفاوت بین شنیدن معمولی حرف مشتری و گوش دادن فعال دقیقاً در چیست؟</li>
+<li><strong>استاد رحیم‌زاده:</strong> شنیدن یعنی فقط صدا به گوش شما می‌رسد؛ اما گوش دادن یعنی سیگنال‌ها وارد مغز می‌شوند، پردازش می‌شوند و شما با واکنش به‌جا و تأیید هوشمندانه نشان می‌دهید که دغدغه طرف مقابل را عمیقاً درک کرده‌اید. تا زمانی که مشتری حس نکند حرفش را فهمیده‌اید، اجازه ورود به پروژه‌اش را به شما نمی‌دهد.</li>
+</ul>
+<h3 id="bcg_1">دیالوگ دوم: درباره نقش بخش معرفی در تلفیق چرخه عمر و BCG</h3>
+<ul>
+<li><strong>دانشجو:</strong> در تلفیق چرخه عمر صنعت و ماتریس BCG، مرحله اول یعنی معرفی محصول منطبق با کدام خانه از ماتریس است؟</li>
+<li><strong>استاد رحیم‌زاده:</strong> دقیقاً منطبق با خانه <strong>علامت سوال (Question Mark)</strong> است؛ رشد بازار بالا ولی سهم شما هنوز اندک است. اگر در این مرحله سرمایه را کورکورانه و بدون کنترل بریزید، به جای تبدیل شدن به ستاره، مستقیماً به شکست مالی می‌رسید.</li>
+</ul>
+<h3 id="_11">تکلیف پایانی دوره (اعلام‌شده توسط استاد رحیم‌زاده)</h3>
+<ul>
+<li>پیاده‌سازی و نگارش بوم مدل کسب‌وکار (BMC) به‌صورت عینی و عملیاتی برای <strong>مدل‌های کسب‌وکار واقعی ایرانی</strong> بر پایه تمامی آموزه‌های پنج جلسه دوره.</li>
+</ul>
+<hr />
+<h2 id="_12">۸. کتاب‌شناسی و مراجع علمی جلسه پنجم</h2>
+<div class="overflow-x-auto my-6">
+  <table class="min-w-full text-right border border-slate-700 rounded-lg overflow-hidden text-sm">
+    <thead class="bg-slate-800 text-amber-400">
+      <tr>
+        <th class="p-3 border-b border-slate-700">ردیف</th>
+        <th class="p-3 border-b border-slate-700">عنوان اثر / مدل مرجع</th>
+        <th class="p-3 border-b border-slate-700">پدیدآورنده / مرجع</th>
+        <th class="p-3 border-b border-slate-700">کاربرد محوری در جلسه پنجم</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-slate-700/50 bg-slate-900/60 text-slate-200">
+      <tr class="hover:bg-slate-800/50">
+        <td class="p-3 font-mono text-amber-400 font-bold">1</td>
+        <td class="p-3 font-semibold text-white">انتشار نوآوری‌ها (منحنی پذیرش و شکاف ۱۶٪)<br><span class="font-mono text-slate-400 text-[11px]">Diffusion of Innovations</span></td>
+        <td class="p-3">اورت راجرز<br><span class="font-mono text-slate-400 text-[11px]">(Everett M. Rogers)</span></td>
+        <td class="p-3 text-slate-300">درک شکاف میان ۲-۳٪ نوآوران اولیه و ۱۳.۵٪ پذیرندگان اولیه جهت برآورد واقعی سهم بازار.</td>
+      </tr>
+      <tr class="hover:bg-slate-800/50">
+        <td class="p-3 font-mono text-amber-400 font-bold">2</td>
+        <td class="p-3 font-semibold text-white">مدیریت بازاریابی (سطوح پنج‌گانه محصول)<br><span class="font-mono text-slate-400 text-[11px]">Marketing Management - Product Levels</span></td>
+        <td class="p-3">فیلیپ کاتلر<br><span class="font-mono text-slate-400 text-[11px]">(Philip Kotler)</span></td>
+        <td class="p-3 text-slate-300">گذار از Core Product به Augmented Product برای خلق تمایز و قیمت‌گذاری پرمیوم.</td>
+      </tr>
+      <tr class="hover:bg-slate-800/50">
+        <td class="p-3 font-mono text-amber-400 font-bold">3</td>
+        <td class="p-3 font-semibold text-white">ماتریس BCG و چرخه عمر صنعت<br><span class="font-mono text-slate-400 text-[11px]">BCG Matrix & Industry Life Cycle</span></td>
+        <td class="p-3">گروه مشاوران بوستون و مایکل پورتر</td>
+        <td class="p-3 text-slate-300">تلفیق چندمدلی برای تخصیص سرمایه و تصمیم‌گیری درباره خروج یا سرمایه‌گذاری مجدد.</td>
+      </tr>
+      <tr class="hover:bg-slate-800/50">
+        <td class="p-3 font-mono text-amber-400 font-bold">4</td>
+        <td class="p-3 font-semibold text-white">طرز فکر (پیش‌نیاز تاب‌آوری در بحران)<br><span class="font-mono text-slate-400 text-[11px]">Mindset: The New Psychology of Success</span></td>
+        <td class="p-3">کارول دوک<br><span class="font-mono text-slate-400 text-[11px]">(Carol S. Dweck)</span></td>
+        <td class="p-3 text-slate-300">رهایی از تله هزینه غرق‌شده و انعطاف ذهنی برای چرخش به‌موقع مدل کسب‌وکار.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+      </div>
+
+    </div>
+
     <!-- TAB 3: BOOKS & REFERENCE SHELF -->
     <div id="content-books" class="tab-content hidden space-y-8">
       
@@ -2242,6 +2551,25 @@
       <!-- Books Grid (12 Books + HBR + Domestic Forewords) -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         
+        <!-- Book 22: Diffusion of Innovations -->
+        <div class="card-hover bg-slate-900 border border-slate-800 rounded-2xl p-6 text-white flex flex-col justify-between shadow-md">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs bg-purple-500/20 text-purple-300 border border-purple-500/30 px-2.5 py-0.5 rounded-full font-bold">انتشار نوآوری</span>
+              <span class="text-xs text-amber-400 font-mono font-bold">#22</span>
+            </div>
+            <h3 class="text-base font-black text-amber-400 mb-1">انتشار نوآوری‌ها (منحنی راجرز)</h3>
+            <div class="text-[11px] font-mono text-slate-400 mb-3">Diffusion of Innovations</div>
+            <p class="text-xs text-slate-300 leading-relaxed text-justify mb-3">
+              <strong>مؤلف:</strong> اورت راجرز (Everett M. Rogers)<br>
+              <strong>کاربرد در BP:</strong> مدل‌سازی عبور از ۲-۳٪ نوآوران اولیه تا شکاف ۱۶٪ و پیش‌بینی واقع‌بینانه سرعت پذیرش بازار.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-800 text-[11px] text-purple-300">
+            <strong>نکته جلسه پنجم:</strong> اگر عبور از شکاف ممکن نیست، استراتژی خروج (Exit) را فعال کنید.
+          </div>
+        </div>
+
         <!-- Book 20: Testing Business Ideas -->
         <div class="card-hover bg-slate-900 border border-slate-800 rounded-2xl p-6 text-white flex flex-col justify-between shadow-md">
           <div>
@@ -2923,7 +3251,15 @@
 <li><strong>تله موفقیت (Success Trap) و گذار پلتفرمی:</strong> سازمان‌ها نباید قربانی موفقیت دیروز شوند (کیس صابون مسافرتی). با <strong>بنچمارک شکاف زنجیره ارزش</strong> و چرخش از فروش محصول صرف به خدمات مستمر و پلتفرم‌های چندبرندی (نظیر سرویس فلیت <strong>هیلتی</strong> و جهش میلیون‌دلاری به ارزش میلیاردی پلتفرم‌ها در ۱۰ سال)، مقیاس‌پذیری پایدار رقم می‌خورد.</li>
 </ul>
 <hr />
-<h2 id="ide-matrix">۱۸. ماتریس تصمیم‌گیری و اعتبارسنجی ایده تا اجرا (IDE-Matrix)</h2>
+<h2 id="_13">۱۸. سطوح ارزش محصول، مدیریت عدم قطعیت، منحنی راجرز و اکوسیستم پلتفرمی</h2>
+<ul>
+<li><strong>صعود در سطوح پنج‌گانه محصول:</strong> پرهیز از توقف در سطح محصول خام (<em>Core Product</em>) و حرکت به سوی محصول توسعه‌یافته (<em>Augmented Product</em>) و ارزش هویتی (مانند جایگاه هویتی رولکس یا اکوسیستم کلمن) همراه با گوش دادن فعال و کنترل آمیگدال در مذاکرات B2B.</li>
+<li><strong>پرهیز از تله هزینه غرق‌شده (Sunk Cost Bias):</strong> تفکیک کیفیت فنی محصول از خطای بخش‌بندی بازار (کیس سه‌چرخه برقی لندنی) و آمادگی برای تغییر سگمنت یا اجرای <strong>استراتژی خروج (Exit Strategy)</strong>.</li>
+<li><strong>تلفیق مدل‌ها و استراتژی دوگانه:</strong> هم‌افزایی <strong>ماتریس BCG</strong> و <strong>چرخه عمر صنعت</strong> (تطبیق مرحله معرفی با علامت سوال)، یکپارچه‌سازی رو به عقب (کیس تیفانی)، و اجرای هم‌زمان تاب‌آوری بقا و رشد در بحران‌ها (کیس انویدیا).</li>
+<li><strong>شکاف ۱۶٪ منحنی راجرز و اکوسیستم تائوبائو:</strong> عبور مهندسی‌شده از دره میان ۲-۳٪ نوآوران اولیه تا ۱۳.۵٪ پذیرندگان اولیه، و ساخت اکوسیستم پلتفرمی یکپارچه مبتنی بر اعتماد و پرداخت امانی (الگوی <strong>تائوبائو / علی‌بابا</strong> در برابر توسعه جزیره‌ای).</li>
+</ul>
+<hr />
+<h2 id="ide-matrix">۱۹. ماتریس تصمیم‌گیری و اعتبارسنجی ایده تا اجرا (IDE-Matrix)</h2>
 <div class="overflow-x-auto my-6">
   <table class="min-w-full text-right border border-slate-700 rounded-lg overflow-hidden text-sm">
     <thead class="bg-slate-800 text-amber-400">
@@ -3065,6 +3401,12 @@
           <td class="p-3">پاتریک وان در پیل و تیم کلارک</td>
           <td class="p-3 text-slate-300">چرخه بی‌نهایت طراحی کسب‌وکار (Infinity Loop) و هم‌راستاسازی تیم‌های سازمانی.</td>
         </tr>
+        <tr class="hover:bg-slate-800/50">
+          <td class="p-3 font-mono text-amber-400 font-bold">15</td>
+          <td class="p-3 font-semibold text-white">انتشار نوآوری‌ها (منحنی پذیرش و شکاف ۱۶٪)<br><span class="font-mono text-slate-400 text-[11px]">Diffusion of Innovations</span></td>
+          <td class="p-3">اورت راجرز<br><span class="font-mono text-slate-400 text-[11px]">(Everett M. Rogers)</span></td>
+          <td class="p-3 text-slate-300">مدل‌سازی گذار از ۲-۳٪ نوآوران اولیه به ۱۶٪ بازار و تصمیم‌گیری درباره خروج استراتژیک.</td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -3097,7 +3439,7 @@
 <li><strong>موانع نیازمند مدیریت (-):</strong> کسب حمایت مدیریت ارشد، غلبه بر فرآیندهای آهسته و غیرمنعطف، مدیریت اثرات نامطلوب حیطه‌ها بر یکدیگر (Cannibalization)، مدیریت ریسک شغلی نوآوران و کسب پیروزی‌های بزرگ سریع.</li>
 </ol>
 <hr />
-<h2 id="_13">۲۱. جمع‌بندی مدیریتی و مانیفست بقای بنگاه در شرایط نااطمینانی</h2>
+<h2 id="_14">۲۱. جمع‌بندی مدیریتی و مانیفست بقای بنگاه در شرایط نااطمینانی</h2>
 <p>طرح تدوین کسب‌وکار، مرز میان کارآفرینی حرفه‌ای و قمار تجاری است. مدیری که پیش از ورود به بازار، فرضیات خود را در کوره امکان‌سنجی پویا ذوب کرده، انضباط جریان نقدینگی را به اثبات رسانده، ارزش پیشنهادی را بر اساس کارهای واقعی مشتری (JTBD) بنا نهاده و ساختار برند و خدمات خود را مهندسی کرده باشد، در دشوارترین طوفان‌های اقتصادی نیز مسیر بقا و تعالی بنگاه را تضمین خواهد کرد.</p>
       </div>
     </div>
@@ -3278,7 +3620,7 @@
   <script>
     // Tab switching logic
     function switchTab(tabId) {
-      const tabs = ['overview', 'session1', 'session2', 'session3', 'session4', 'books', 'handbook', 'simulator', 'cases'];
+      const tabs = ['overview', 'session1', 'session2', 'session3', 'session4', 'session5', 'books', 'handbook', 'simulator', 'cases'];
       tabs.forEach(id => {
         const el = document.getElementById('content-' + id);
         if (el) el.classList.add('hidden');
